@@ -1,6 +1,8 @@
 # 🛒 E-commerce Customer Behavior Analysis
 ### Npontu Technologies — Data Science Assignment
 **Analyst:** Lawrence Koomson | BSc. Information Technology | University of Cape Coast | 2026
+## 👁️ View Full Notebook
+📄 [Click here to view the complete analysis](https://github.com/lawrykoomson/npontu-ecommerce-analysis/blob/main/ecommerce_analysis.html)
 
 ---
 
